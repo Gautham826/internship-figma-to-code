@@ -1,0 +1,114 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Startup Framework theme
+   * Based on the Figma design with purple gradient backgrounds and vibrant accents
+  */
+  :root {
+    /* Main theme colors - using Startup Framework purple theme */
+    --background: 257 66% 31%; /* #2F1893 - main purple background */
+    --foreground: 0 0% 100%; /* White text */
+
+    --card: 257 66% 31%; /* Same as background for transparency */
+    --card-foreground: 0 0% 100%;
+
+    --popover: 257 66% 31%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 194 87% 45%; /* #25DAC5 - teal primary action */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 256 74% 52%; /* #482BE7 - purple secondary action */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 257 66% 31%;
+    --muted-foreground: 0 0% 100% / 0.7;
+
+    --accent: 336 78% 57%; /* #E93A7D - pink accent */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 100% / 0.2; /* Semi-transparent white borders */
+    --input: 0 0% 100% / 0.1;
+    --ring: 194 87% 45%;
+
+    --radius: 0.5rem;
+
+    /* Startup Framework specific colors */
+    --startup-dark: 257 66% 31%; /* #2F1893 */
+    --startup-primary: 194 87% 45%; /* #25DAC5 */
+    --startup-secondary: 256 74% 52%; /* #482BE7 */
+    --startup-tertiary: 336 78% 57%; /* #E93A7D */
+    --startup-heading: 257 80% 21%; /* #1E0E62 */
+    --startup-grey: 267 30% 92%; /* #EBEAED */
+    --startup-text: 254 55% 15% / 0.4; /* rgba(21, 20, 57, 0.4) */
+
+    /* Sidebar colors adapted for purple theme */
+    --sidebar-background: 257 66% 31%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 194 87% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 257 66% 35%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100% / 0.15;
+    --sidebar-ring: 194 87% 45%;
+  }
+
+  .dark {
+    /* Keep same as light theme since we're using a consistent purple theme */
+    --background: 257 66% 31%;
+    --foreground: 0 0% 100%;
+
+    --card: 257 66% 31%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 257 66% 31%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 194 87% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 256 74% 52%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 257 66% 31%;
+    --muted-foreground: 0 0% 100% / 0.7;
+
+    --accent: 336 78% 57%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 100% / 0.2;
+    --input: 0 0% 100% / 0.1;
+    --ring: 194 87% 45%;
+
+    --sidebar-background: 257 66% 31%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 194 87% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 257 66% 35%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 100% / 0.15;
+    --sidebar-ring: 194 87% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
